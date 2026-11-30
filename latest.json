@@ -1,7 +1,7 @@
 {
-  "versionCode": 142,
-  "versionName": "0.4.24",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.24/GR_Cutter_Android_v0.4.24.apk",
-  "sha256": "94972e66907af12a6810e6bb94e279be9de4910c601fc79e32cc810b699a7c89",
-  "notes": "Nos kits frente e verso do Full, a fila corta primeiro as frentes e depois os versos da mesma impress\u00e3o e material. Cada pe\u00e7a mant\u00e9m seu pedido, sua etiqueta e o progresso na retomada."
+  "versionCode": 143,
+  "versionName": "0.4.25",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.25/GR_Cutter_Android_v0.4.25.apk",
+  "sha256": "25079c51989d29f3c33b07cd630701c167a48a2d7b65983dadf9710473efaba2",
+  "notes": "No carregamento dos Marketplaces, uma falha no cat\u00e1logo de moldes deixa as pe\u00e7as afetadas em A conferir e permite preparar as demais. Retomar carregamento tenta completar os moldes pendentes na mesma impress\u00e3o, preservando a fila e evitando duplica\u00e7\u00f5es.\n"
 }
