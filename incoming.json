@@ -1,6 +1,6 @@
 {
-  "versionCode": 144,
-  "versionName": "0.4.26",
-  "sha256": "e87bf8ba0f9d3463542aa0c82f92f7778cf801141435b7458f131509b0eb16f9",
-  "notes": "Cortes de tablet e multimídia que exigem folha de 13″ ficam no fim da fila, depois dos cortes no rolo. O GR Cutter confere o tamanho real do molde antes de enviar à máquina e sinaliza os que precisam de revisão."
+  "versionCode": 145,
+  "versionName": "0.4.27",
+  "sha256": "3c144a73df631159a3fb1751a9a7a1052242de855f985413e2b65e58ffe1c44b",
+  "notes": "O GR Cutter confere os moldes de carro e tablet com a área útil de 22 × 30 cm da folha de 13″, reservando 1 cm em cada borda. Os cortes que precisam dessa folha continuam depois dos cortes no rolo. A fila preserva a peça e o vínculo quando o molde precisa de conferência. O app bloqueia também os ajustes que deslocariam o recorte para a margem."
 }
