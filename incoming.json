@@ -1,6 +1,6 @@
 {
-  "versionCode": 145,
-  "versionName": "0.4.27",
-  "sha256": "3c144a73df631159a3fb1751a9a7a1052242de855f985413e2b65e58ffe1c44b",
-  "notes": "O GR Cutter confere os moldes de carro e tablet com a área útil de 22 × 30 cm da folha de 13″, reservando 1 cm em cada borda. Os cortes que precisam dessa folha continuam depois dos cortes no rolo. A fila preserva a peça e o vínculo quando o molde precisa de conferência. O app bloqueia também os ajustes que deslocariam o recorte para a margem."
+  "versionCode": 146,
+  "versionName": "0.4.28",
+  "sha256": "6908018976459112fb03fc1464dcce6929123f9c432c0fa8d9a312afd8c0e20a",
+  "notes": "No Full, os kits Frente e Verso são cortados por modelo. Todas as frentes do modelo saem primeiro, depois todos os versos. A fila pausa ao concluir o modelo e aplica essa ordem também aos cortes pendentes que já estavam salvos."
 }
