@@ -1,7 +1,7 @@
 {
-  "versionCode": 144,
-  "versionName": "0.4.26",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.26/GR_Cutter_Android_v0.4.26.apk",
-  "sha256": "e87bf8ba0f9d3463542aa0c82f92f7778cf801141435b7458f131509b0eb16f9",
-  "notes": "Cortes de tablet e multim\u00eddia que exigem folha de 13\u2033 ficam no fim da fila, depois dos cortes no rolo. O GR Cutter confere o tamanho real do molde antes de enviar \u00e0 m\u00e1quina e sinaliza os que precisam de revis\u00e3o."
+  "versionCode": 145,
+  "versionName": "0.4.27",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.27/GR_Cutter_Android_v0.4.27.apk",
+  "sha256": "3c144a73df631159a3fb1751a9a7a1052242de855f985413e2b65e58ffe1c44b",
+  "notes": "O GR Cutter confere os moldes de carro e tablet com a \u00e1rea \u00fatil de 22 \u00d7 30 cm da folha de 13\u2033, reservando 1 cm em cada borda. Os cortes que precisam dessa folha continuam depois dos cortes no rolo. A fila preserva a pe\u00e7a e o v\u00ednculo quando o molde precisa de confer\u00eancia. O app bloqueia tamb\u00e9m os ajustes que deslocariam o recorte para a margem."
 }
