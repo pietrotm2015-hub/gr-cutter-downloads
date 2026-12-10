@@ -1,1 +1,6 @@
-{"versionCode":142,"versionName":"0.4.24","sha256":"94972e66907af12a6810e6bb94e279be9de4910c601fc79e32cc810b699a7c89","notes":"Nos kits frente e verso do Full, a fila corta primeiro as frentes e depois os versos da mesma impressão e material. Cada peça mantém seu pedido, sua etiqueta e o progresso na retomada."}
+{
+  "versionCode": 144,
+  "versionName": "0.4.26",
+  "sha256": "e87bf8ba0f9d3463542aa0c82f92f7778cf801141435b7458f131509b0eb16f9",
+  "notes": "Cortes de tablet e multimídia que exigem folha de 13″ ficam no fim da fila, depois dos cortes no rolo. O GR Cutter confere o tamanho real do molde antes de enviar à máquina e sinaliza os que precisam de revisão."
+}
