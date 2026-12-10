@@ -1,7 +1,7 @@
 {
-  "versionCode": 143,
-  "versionName": "0.4.25",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.25/GR_Cutter_Android_v0.4.25.apk",
-  "sha256": "25079c51989d29f3c33b07cd630701c167a48a2d7b65983dadf9710473efaba2",
-  "notes": "No carregamento dos Marketplaces, uma falha no cat\u00e1logo de moldes deixa as pe\u00e7as afetadas em A conferir e permite preparar as demais. Retomar carregamento tenta completar os moldes pendentes na mesma impress\u00e3o, preservando a fila e evitando duplica\u00e7\u00f5es.\n"
+  "versionCode": 144,
+  "versionName": "0.4.26",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.26/GR_Cutter_Android_v0.4.26.apk",
+  "sha256": "e87bf8ba0f9d3463542aa0c82f92f7778cf801141435b7458f131509b0eb16f9",
+  "notes": "Cortes de tablet e multim\u00eddia que exigem folha de 13\u2033 ficam no fim da fila, depois dos cortes no rolo. O GR Cutter confere o tamanho real do molde antes de enviar \u00e0 m\u00e1quina e sinaliza os que precisam de revis\u00e3o."
 }
