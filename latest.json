@@ -1,7 +1,7 @@
 {
-  "versionCode": 152,
-  "versionName": "0.4.34",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.34/GR_Cutter_Android_v0.4.34.apk",
-  "sha256": "859de7b7c9aa9082834415a90321300edfe9e75e64be7d90f3ffc15621c43edb",
-  "notes": "Uma verifica\u00e7\u00e3o autom\u00e1tica mant\u00e9m o APK importado e j\u00e1 conferido quando o canal oferece a mesma vers\u00e3o ou uma anterior. A instala\u00e7\u00e3o continua conferindo a assinatura, a vers\u00e3o e o estado das filas."
+  "versionCode": 153,
+  "versionName": "0.4.35",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.35/GR_Cutter_Android_v0.4.35.apk",
+  "sha256": "04ce9d9d16068d92272a8c54dcd5ac8429788c4046ecc682471339bd8ee29c9a",
+  "notes": "Ao iniciar as duas filas, o GR Cutter mant\u00e9m a confer\u00eancia exclusiva at\u00e9 decidir o in\u00edcio na tela. Uma pausa durante a confer\u00eancia cancela o in\u00edcio conjunto sem liberar a fila de privacidade depois. A privacidade continua aguardando a confirma\u00e7\u00e3o de corte na transparente."
 }
