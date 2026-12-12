@@ -1,7 +1,7 @@
 {
-  "versionCode": 158,
-  "versionName": "0.4.40",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.40/GR_Cutter_Android_v0.4.40.apk",
-  "sha256": "28bcaa5a0707f19c2fc1f9f271b4f1b9b87aa27bceb58229844cd5aa4d1b79a6",
-  "notes": "Um lote atendido por devolu\u00e7\u00f5es preserva a sele\u00e7\u00e3o dos demais lotes. A tela informa que o lote foi atendido, sem levar o operador a outra fila de cortes."
+  "versionCode": 159,
+  "versionName": "0.4.41",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.41/GR_Cutter_Android_v0.4.41.apk",
+  "sha256": "c2d6dd090f4dcc5bad6527462a0b5a22c35aba099cdae8f8add5bdb2090292ea",
+  "notes": "O GR Cutter confere novamente a sele\u00e7\u00e3o depois da autoriza\u00e7\u00e3o do Android. Uma fila alterada ou um in\u00edcio cancelado permanece pausado at\u00e9 um novo toque em Iniciar."
 }
