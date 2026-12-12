@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "0.4.38",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.38/GR_Cutter_Android_v0.4.38.apk",
-  "sha256": "ea9b1b6a6ae243eeffdf3c1d472283e2be74b7b5f1a4774628c7ad1c7a945328",
-  "notes": "Um toque repetido em Iniciar as duas filas preserva a espera da Privacidade pelo progresso f\u00edsico da Transparente."
+  "versionCode": 157,
+  "versionName": "0.4.39",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.39/GR_Cutter_Android_v0.4.39.apk",
+  "sha256": "b7a155196b3f359aa5698f3a27162a12c0b3fdb8bd69fa67a3403b31f1a62a3e",
+  "notes": "A prepara\u00e7\u00e3o e a retomada de filas restauradas aguardam a verifica\u00e7\u00e3o do v\u00ednculo original do Repor. Os lotes e as pend\u00eancias s\u00e3o mantidos durante a recupera\u00e7\u00e3o."
 }
