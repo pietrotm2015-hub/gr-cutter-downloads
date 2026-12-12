@@ -1,1 +1,1 @@
-{"versionCode": 155, "versionName": "0.4.37", "sha256": "31d5f57fac8db5d02a750062e47c7695c1a3de7af44e11b2a9d83f8b9bbaab6b", "notes": "A preparação e a conferência de devoluções preservam o lote quando muda o vínculo do Repor. A tela pede nova conferência antes de preparar a fila."}
+{"versionCode": 156, "versionName": "0.4.38", "sha256": "ea9b1b6a6ae243eeffdf3c1d472283e2be74b7b5f1a4774628c7ad1c7a945328", "notes": "Um toque repetido em Iniciar as duas filas preserva a espera da Privacidade pelo progresso físico da Transparente."}
