@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "0.4.31",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.31/GR_Cutter_Android_v0.4.31.apk",
-  "sha256": "c266c20405d0bf3b713dd108f3ad86d4114345d932985b91edcb8026cfd5e3f7",
-  "notes": "O GR Cutter fecha os avisos de opera\u00e7\u00e3o e diagn\u00f3stico ao encerrar a tela, evitando que uma janela antiga fique presa quando o aplicativo for reaberto."
+  "versionCode": 150,
+  "versionName": "0.4.32",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.32/GR_Cutter_Android_v0.4.32.apk",
+  "sha256": "5fc5c39a8f87bf20c79320c7178538e71f26ba3c04d9bf75943cdf0ebdf8483d",
+  "notes": "Ao carregar, preparar ou retomar uma fila, revise os cortes na Produ\u00e7\u00e3o e toque em Iniciar quando quiser cortar.\r\nAs novas impress\u00f5es n\u00e3o entram numa execu\u00e7\u00e3o autom\u00e1tica j\u00e1 em andamento.\r\nRetomar este lote confere a impress\u00e3o aberta e mostra o resultado assim que terminar."
 }
