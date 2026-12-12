@@ -1,6 +1,1 @@
-{
-  "versionCode": 146,
-  "versionName": "0.4.28",
-  "sha256": "6908018976459112fb03fc1464dcce6929123f9c432c0fa8d9a312afd8c0e20a",
-  "notes": "No Full, os kits Frente e Verso são cortados por modelo. Todas as frentes do modelo saem primeiro, depois todos os versos. A fila pausa ao concluir o modelo e aplica essa ordem também aos cortes pendentes que já estavam salvos."
-}
+{"versionCode":147,"versionName":"0.4.29","sha256":"0d821b917ab04ac166086f2ac55ce2d4475ee3306df9c7ca49c8532651ab7eff","notes":"Os moldes de Imagens Hidrogel respeitam a área útil de 22 × 30 cm da folha de 13 polegadas. Ao atualizar um lote, o aplicativo aponta para conferência quando o Repor retirar um vínculo automático ainda fora da fila de corte, preservando as escolhas manuais e os cortes já preparados."}
