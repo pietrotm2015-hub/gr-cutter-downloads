@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "0.4.29",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.29/GR_Cutter_Android_v0.4.29.apk",
-  "sha256": "0d821b917ab04ac166086f2ac55ce2d4475ee3306df9c7ca49c8532651ab7eff",
-  "notes": "Os moldes de Imagens Hidrogel respeitam a \u00e1rea \u00fatil de 22 \u00d7 30 cm da folha de 13 polegadas. Ao atualizar um lote, o aplicativo aponta para confer\u00eancia quando o Repor retirar um v\u00ednculo autom\u00e1tico ainda fora da fila de corte, preservando as escolhas manuais e os cortes j\u00e1 preparados."
+  "versionCode": 148,
+  "versionName": "0.4.30",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.30/GR_Cutter_Android_v0.4.30.apk",
+  "sha256": "c26cbe4571d593f218fd05cfb20c0bd4fbbacc7a15f447be46f224571a9ab87c",
+  "notes": "O GR Cutter consulta o recibo no endere\u00e7o normal do lote ao restaurar uma fila. A recupera\u00e7\u00e3o usa o mesmo v\u00ednculo e confere as pe\u00e7as registradas pelo Repor antes de retomar a fila."
 }
