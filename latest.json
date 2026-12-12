@@ -1,7 +1,7 @@
 {
-  "versionCode": 150,
-  "versionName": "0.4.32",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.32/GR_Cutter_Android_v0.4.32.apk",
-  "sha256": "5fc5c39a8f87bf20c79320c7178538e71f26ba3c04d9bf75943cdf0ebdf8483d",
-  "notes": "Ao carregar, preparar ou retomar uma fila, revise os cortes na Produ\u00e7\u00e3o e toque em Iniciar quando quiser cortar.\r\nAs novas impress\u00f5es n\u00e3o entram numa execu\u00e7\u00e3o autom\u00e1tica j\u00e1 em andamento.\r\nRetomar este lote confere a impress\u00e3o aberta e mostra o resultado assim que terminar."
+  "versionCode": 151,
+  "versionName": "0.4.33",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.33/GR_Cutter_Android_v0.4.33.apk",
+  "sha256": "108c2c9985e9db4fa32e4d1b8be14356c60a23949dc156859186d94b8d12eab1",
+  "notes": "Retomar confere no Repor o que j\u00e1 foi confirmado antes da perda de conex\u00e3o e mant\u00e9m a fila protegida at\u00e9 receber o recibo.\r\nAo voltar ao mesmo lote depois de deixar o aplicativo em segundo plano, a tela mostra o resultado da confer\u00eancia.\r\nA prepara\u00e7\u00e3o mant\u00e9m os cortes aguardando o toque em Iniciar na Produ\u00e7\u00e3o."
 }
