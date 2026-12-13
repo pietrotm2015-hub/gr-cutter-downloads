@@ -1,7 +1,7 @@
 {
-  "versionCode": 164,
-  "versionName": "0.4.46",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.46/GR_Cutter_Android_v0.4.46.apk",
-  "sha256": "9247e41e3eadc013da6f2219a17af47a24c42ba36d390da70621842a0a4ef8f2",
-  "notes": "O GR Cutter mant\u00e9m a fila pausada at\u00e9 confirmar que a sele\u00e7\u00e3o de pe\u00e7as e a m\u00e1quina ainda correspondem ao in\u00edcio autorizado."
+  "versionCode": 165,
+  "versionName": "0.4.47",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.47/GR_Cutter_Android_v0.4.47.apk",
+  "sha256": "2f4314610bd122178cdbc947269f72858ad3ea4b3493c1f59ce489e5cfe7afd7",
+  "notes": "Se o Android impedir o in\u00edcio do servi\u00e7o de corte, o GR Cutter exibe o aviso e mant\u00e9m as filas pausadas para uma nova a\u00e7\u00e3o do operador."
 }
