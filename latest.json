@@ -1,7 +1,7 @@
 {
-  "versionCode": 166,
-  "versionName": "0.4.48",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.48/GR_Cutter_Android_v0.4.48.apk",
-  "sha256": "ed47cd7e4dbc2876f78a47f7e829c7dba76301f65f7dfae8f28a0dd9e9129ed2",
-  "notes": "Se a revis\u00e3o do PDF mudar durante a confer\u00eancia, o GR Cutter consulta a vers\u00e3o nova uma vez dentro da mesma a\u00e7\u00e3o. As filas continuam pausadas at\u00e9 o in\u00edcio expl\u00edcito."
+  "versionCode": 167,
+  "versionName": "0.4.49",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.49/GR_Cutter_Android_v0.4.49.apk",
+  "sha256": "080ef60e147fb64605d62fc60728c13b30f99e5c393c22fef57203c8df69f046",
+  "notes": "O GR Cutter reaproveita o detalhe inicial quando o Repor confirma a mesma revis\u00e3o da impress\u00e3o. A confer\u00eancia continua verificando o manifesto antes de liberar a fila para o operador."
 }
