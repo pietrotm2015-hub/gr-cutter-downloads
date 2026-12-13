@@ -1,1 +1,1 @@
-{"versionName": "0.4.46", "versionCode": 164, "sha256": "9247e41e3eadc013da6f2219a17af47a24c42ba36d390da70621842a0a4ef8f2", "notes": "O GR Cutter mantém a fila pausada até confirmar que a seleção de peças e a máquina ainda correspondem ao início autorizado."}
+{"versionName": "0.4.47", "versionCode": 165, "sha256": "2f4314610bd122178cdbc947269f72858ad3ea4b3493c1f59ce489e5cfe7afd7", "notes": "Se o Android impedir o início do serviço de corte, o GR Cutter exibe o aviso e mantém as filas pausadas para uma nova ação do operador."}
