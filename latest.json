@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "0.4.42",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.42/GR_Cutter_Android_v0.4.42.apk",
-  "sha256": "937a02ed5f98eb0beafa685c51e810645d11601c612c09b4a6c4cd4618d19cf3",
-  "notes": "Cada autoriza\u00e7\u00e3o do Android fica vinculada ao pedido que abriu o di\u00e1logo. Uma resposta atrasada ou duplicada n\u00e3o inicia a fila que aguarda outra confirma\u00e7\u00e3o."
+  "versionCode": 161,
+  "versionName": "0.4.43",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.43/GR_Cutter_Android_v0.4.43.apk",
+  "sha256": "8cc5eddc747d81522cc4abeb1dc067234c2dbe108d5f24be4d3dad246217b569",
+  "notes": "Toques repetidos em Iniciar preservam a primeira autoriza\u00e7\u00e3o de Bluetooth enquanto o Android aguarda a confirma\u00e7\u00e3o. A mesma autoriza\u00e7\u00e3o inicia a fila uma \u00fanica vez."
 }
