@@ -1,1 +1,1 @@
-{"versionName": "0.4.52", "versionCode": 170, "sha256": "3f254e89d28071c628dba321a55ed34027c3ab3cc72451ce05b4cfc9f1dfbe15", "notes": "Retomar a conferência volta a tentar automaticamente as leituras do Repor que falham de forma temporária, mesmo depois de uma tentativa anterior ter esgotado suas retentativas."}
+{"versionName": "0.4.53", "versionCode": 171, "sha256": "284b50bb0c38237ae489792978e93ac3368b62ede7bd2dbfedf50f017d214894", "notes": "A atualização manual de impressões libera a tela ao concluir, mesmo se o catálogo local ou o vínculo ainda estiver abrindo."}
