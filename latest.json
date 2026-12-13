@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "0.4.59",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.59/GR_Cutter_Android_v0.4.59.apk",
-  "sha256": "a768c081892a982c8a600eaad32612cc94364be8a02f373b81dd1473129b49bd",
-  "notes": "A confer\u00eancia de impress\u00f5es espera a confirma\u00e7\u00e3o da \u00faltima p\u00e1gina. Se a resposta vier incompleta, o lote fica salvo para retomar e as duas filas ficam aguardando o comando de iniciar."
+  "versionCode": 178,
+  "versionName": "0.4.60",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.60/GR_Cutter_Android_v0.4.60.apk",
+  "sha256": "9353aeb16c72d73c1eafac36e1d05f0c565b88167e9d71ad37d90a75e2e2fb90",
+  "notes": "A confer\u00eancia identifica p\u00e1ginas vazias com continua\u00e7\u00e3o e respostas com vers\u00e3o de pagina\u00e7\u00e3o inv\u00e1lida. O lote continua dispon\u00edvel para retomar e as filas aguardam o comando de in\u00edcio."
 }
