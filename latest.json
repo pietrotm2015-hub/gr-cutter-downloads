@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "0.4.44",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.44/GR_Cutter_Android_v0.4.44.apk",
-  "sha256": "caa0c7dd3625ffa4876ad85382f00c6d7fd1ebb7be992f4e6908e99a60174f28",
-  "notes": "Retomar confer\u00eancia consulta as partes do PDF selecionado quando o Repor est\u00e1 atualizado. A fila continua aguardando sua confirma\u00e7\u00e3o antes de iniciar o corte."
+  "versionCode": 163,
+  "versionName": "0.4.45",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.45/GR_Cutter_Android_v0.4.45.apk",
+  "sha256": "749499f96cfa338b7ec17f5cbc78147dd7d2a1798ca5226661cf3c2aa3554169",
+  "notes": "O GR Cutter confirma a autoriza\u00e7\u00e3o da fila antes de iniciar cada execu\u00e7\u00e3o. Comandos antigos ou sem autoriza\u00e7\u00e3o s\u00e3o descartados e a origem do in\u00edcio fica no diagn\u00f3stico."
 }
