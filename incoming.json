@@ -1,1 +1,1 @@
-{"versionName": "0.4.53", "versionCode": 171, "sha256": "284b50bb0c38237ae489792978e93ac3368b62ede7bd2dbfedf50f017d214894", "notes": "A atualização manual de impressões libera a tela ao concluir, mesmo se o catálogo local ou o vínculo ainda estiver abrindo."}
+{"versionName": "0.4.54", "versionCode": 172, "sha256": "c13a8f294e6579b6942d07e8f2a95c817905485a0e83e6158345dc2828d27a7d", "notes": "O pedido de início é invalidado se a cortadora mudar de sessão Bluetooth durante a conferência ou antes de receber a autorização."}
