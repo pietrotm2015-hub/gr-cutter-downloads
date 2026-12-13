@@ -1,1 +1,1 @@
-{"versionName": "0.4.56", "versionCode": 174, "sha256": "d62c73706ca79fe853f8ad78580f5ec3dfc189c36f975b965079a43410d9e7e2", "notes": "Retomar preserva o marketplace e o material da lista inteira, incluindo impressões que ainda não foram recebidas."}
+{"versionName": "0.4.57", "versionCode": 175, "sha256": "a0a16dd6e0a82c5e22fd45a7369308ce5112d55aeb3ebc2941a5850b08a31167", "notes": "Retomar conferência recupera até duas falhas temporárias na mesma operação de leitura, inclusive na mesma página. A fila é preservada e o corte exige Iniciar."}
