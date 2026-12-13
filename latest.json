@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "0.4.41",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.41/GR_Cutter_Android_v0.4.41.apk",
-  "sha256": "c2d6dd090f4dcc5bad6527462a0b5a22c35aba099cdae8f8add5bdb2090292ea",
-  "notes": "O GR Cutter confere novamente a sele\u00e7\u00e3o depois da autoriza\u00e7\u00e3o do Android. Uma fila alterada ou um in\u00edcio cancelado permanece pausado at\u00e9 um novo toque em Iniciar."
+  "versionCode": 160,
+  "versionName": "0.4.42",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.42/GR_Cutter_Android_v0.4.42.apk",
+  "sha256": "937a02ed5f98eb0beafa685c51e810645d11601c612c09b4a6c4cd4618d19cf3",
+  "notes": "Cada autoriza\u00e7\u00e3o do Android fica vinculada ao pedido que abriu o di\u00e1logo. Uma resposta atrasada ou duplicada n\u00e3o inicia a fila que aguarda outra confirma\u00e7\u00e3o."
 }
