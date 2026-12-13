@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "0.4.62",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.62/GR_Cutter_Android_v0.4.62.apk",
-  "sha256": "5c2d2d85525b032486da5a8e9f155923558e3bed3f55ebf1c2ca139f92a69973",
-  "notes": "Retomar a confer\u00eancia permanece vinculado \u00e0 impress\u00e3o e \u00e0 conex\u00e3o exibidas no bot\u00e3o.\nO menu de devolu\u00e7\u00f5es preserva o lote que estava aberto ao escolher a a\u00e7\u00e3o, mesmo que a tela passe a mostrar outra impress\u00e3o."
+  "versionCode": 181,
+  "versionName": "0.4.63",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.63/GR_Cutter_Android_v0.4.63.apk",
+  "sha256": "31638634e63f1c1e1c0e923e3e8fc1df5e44d607571ad5283e1dfc361c3c4a0e",
+  "notes": "A lista e a retomada conferem a ordem das impress\u00f5es e preservam a \u00faltima p\u00e1gina v\u00e1lida quando o Repor devolve registros repetidos ou fora de sequ\u00eancia.\nA busca de impress\u00f5es antigas avan\u00e7a somente quando o Repor confirma a continua\u00e7\u00e3o correta. Uma resposta incompleta mant\u00e9m a confer\u00eancia dispon\u00edvel para retomar."
 }
