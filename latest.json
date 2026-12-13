@@ -1,7 +1,7 @@
 {
-  "versionCode": 169,
-  "versionName": "0.4.51",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.51/GR_Cutter_Android_v0.4.51.apk",
-  "sha256": "0b1f14dfc6cb4de4f8ec32802c4f93bd45995c4ca09c4b6d339cdd8d8e8ec9f9",
-  "notes": "O GR Cutter descarta pedidos de in\u00edcio que o servi\u00e7o Android n\u00e3o confirmou no prazo e mant\u00e9m as filas pausadas para uma nova a\u00e7\u00e3o expl\u00edcita."
+  "versionCode": 170,
+  "versionName": "0.4.52",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.52/GR_Cutter_Android_v0.4.52.apk",
+  "sha256": "3f254e89d28071c628dba321a55ed34027c3ab3cc72451ce05b4cfc9f1dfbe15",
+  "notes": "Retomar a confer\u00eancia volta a tentar automaticamente as leituras do Repor que falham de forma tempor\u00e1ria, mesmo depois de uma tentativa anterior ter esgotado suas retentativas."
 }
