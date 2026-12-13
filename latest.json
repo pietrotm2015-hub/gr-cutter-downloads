@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "0.4.56",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.56/GR_Cutter_Android_v0.4.56.apk",
-  "sha256": "d62c73706ca79fe853f8ad78580f5ec3dfc189c36f975b965079a43410d9e7e2",
-  "notes": "Retomar preserva o marketplace e o material da lista inteira, incluindo impress\u00f5es que ainda n\u00e3o foram recebidas."
+  "versionCode": 175,
+  "versionName": "0.4.57",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.57/GR_Cutter_Android_v0.4.57.apk",
+  "sha256": "a0a16dd6e0a82c5e22fd45a7369308ce5112d55aeb3ebc2941a5850b08a31167",
+  "notes": "Retomar confer\u00eancia recupera at\u00e9 duas falhas tempor\u00e1rias na mesma opera\u00e7\u00e3o de leitura, inclusive na mesma p\u00e1gina. A fila \u00e9 preservada e o corte exige Iniciar."
 }
