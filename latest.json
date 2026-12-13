@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "0.4.53",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.53/GR_Cutter_Android_v0.4.53.apk",
-  "sha256": "284b50bb0c38237ae489792978e93ac3368b62ede7bd2dbfedf50f017d214894",
-  "notes": "A atualiza\u00e7\u00e3o manual de impress\u00f5es libera a tela ao concluir, mesmo se o cat\u00e1logo local ou o v\u00ednculo ainda estiver abrindo."
+  "versionCode": 172,
+  "versionName": "0.4.54",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.54/GR_Cutter_Android_v0.4.54.apk",
+  "sha256": "c13a8f294e6579b6942d07e8f2a95c817905485a0e83e6158345dc2828d27a7d",
+  "notes": "O pedido de in\u00edcio \u00e9 invalidado se a cortadora mudar de sess\u00e3o Bluetooth durante a confer\u00eancia ou antes de receber a autoriza\u00e7\u00e3o."
 }
