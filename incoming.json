@@ -1,1 +1,1 @@
-{"versionName": "0.4.47", "versionCode": 165, "sha256": "2f4314610bd122178cdbc947269f72858ad3ea4b3493c1f59ce489e5cfe7afd7", "notes": "Se o Android impedir o início do serviço de corte, o GR Cutter exibe o aviso e mantém as filas pausadas para uma nova ação do operador."}
+{"versionName": "0.4.48", "versionCode": 166, "sha256": "ed47cd7e4dbc2876f78a47f7e829c7dba76301f65f7dfae8f28a0dd9e9129ed2", "notes": "Se a revisão do PDF mudar durante a conferência, o GR Cutter consulta a versão nova uma vez dentro da mesma ação. As filas continuam pausadas até o início explícito."}
