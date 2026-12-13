@@ -1,7 +1,7 @@
 {
-  "versionCode": 181,
-  "versionName": "0.4.63",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.63/GR_Cutter_Android_v0.4.63.apk",
-  "sha256": "31638634e63f1c1e1c0e923e3e8fc1df5e44d607571ad5283e1dfc361c3c4a0e",
-  "notes": "A lista e a retomada conferem a ordem das impress\u00f5es e preservam a \u00faltima p\u00e1gina v\u00e1lida quando o Repor devolve registros repetidos ou fora de sequ\u00eancia.\nA busca de impress\u00f5es antigas avan\u00e7a somente quando o Repor confirma a continua\u00e7\u00e3o correta. Uma resposta incompleta mant\u00e9m a confer\u00eancia dispon\u00edvel para retomar."
+  "versionCode": 182,
+  "versionName": "0.4.64",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.64/GR_Cutter_Android_v0.4.64.apk",
+  "sha256": "787fd91a76e1e183915c010850e431c2af272155229f7cda749dd2b764576128",
+  "notes": "Retomar na lista de um marketplace confere apenas as impress\u00f5es identificadas daquela lista. Uma pend\u00eancia em outro marketplace fica guardada at\u00e9 a retomada correspondente.\nRetomar todos continua dispon\u00edvel para conferir as listas juntas e recuperar impress\u00f5es cujo marketplace ainda n\u00e3o foi identificado."
 }
