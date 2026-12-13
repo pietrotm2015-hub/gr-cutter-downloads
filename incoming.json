@@ -1,1 +1,1 @@
-{"versionName": "0.4.54", "versionCode": 172, "sha256": "c13a8f294e6579b6942d07e8f2a95c817905485a0e83e6158345dc2828d27a7d", "notes": "O pedido de início é invalidado se a cortadora mudar de sessão Bluetooth durante a conferência ou antes de receber a autorização."}
+{"versionName": "0.4.55", "versionCode": 173, "sha256": "a6091b38d823be7c86b44d75582ce2e53391b2acd0d2d72043490254f72f8e81", "notes": "Cortar agora e Cortar novamente preservam a peça na fila se a sessão Bluetooth mudar durante a preparação. Um novo toque autoriza o início."}
