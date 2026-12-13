@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "0.4.49",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.49/GR_Cutter_Android_v0.4.49.apk",
-  "sha256": "080ef60e147fb64605d62fc60728c13b30f99e5c393c22fef57203c8df69f046",
-  "notes": "O GR Cutter reaproveita o detalhe inicial quando o Repor confirma a mesma revis\u00e3o da impress\u00e3o. A confer\u00eancia continua verificando o manifesto antes de liberar a fila para o operador."
+  "versionCode": 168,
+  "versionName": "0.4.50",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.50/GR_Cutter_Android_v0.4.50.apk",
+  "sha256": "2184c095bb88ff66f7c5b77601cf86b86b5747d13150fc25bb825c65e40290d9",
+  "notes": "Ao retomar um PDF, o GR Cutter mant\u00e9m os materiais que o operador solicitou originalmente para conferir as partes rec\u00e9m-recebidas."
 }
