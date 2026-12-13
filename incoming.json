@@ -1,1 +1,1 @@
-{"versionName": "0.4.45", "versionCode": 163, "sha256": "749499f96cfa338b7ec17f5cbc78147dd7d2a1798ca5226661cf3c2aa3554169", "notes": "O GR Cutter confirma a autorização da fila antes de iniciar cada execução. Comandos antigos ou sem autorização são descartados e a origem do início fica no diagnóstico."}
+{"versionName": "0.4.46", "versionCode": 164, "sha256": "9247e41e3eadc013da6f2219a17af47a24c42ba36d390da70621842a0a4ef8f2", "notes": "O GR Cutter mantém a fila pausada até confirmar que a seleção de peças e a máquina ainda correspondem ao início autorizado."}
