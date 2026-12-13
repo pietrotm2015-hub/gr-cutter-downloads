@@ -1,1 +1,1 @@
-{"versionName": "0.4.55", "versionCode": 173, "sha256": "a6091b38d823be7c86b44d75582ce2e53391b2acd0d2d72043490254f72f8e81", "notes": "Cortar agora e Cortar novamente preservam a peça na fila se a sessão Bluetooth mudar durante a preparação. Um novo toque autoriza o início."}
+{"versionName": "0.4.56", "versionCode": 174, "sha256": "d62c73706ca79fe853f8ad78580f5ec3dfc189c36f975b965079a43410d9e7e2", "notes": "Retomar preserva o marketplace e o material da lista inteira, incluindo impressões que ainda não foram recebidas."}
