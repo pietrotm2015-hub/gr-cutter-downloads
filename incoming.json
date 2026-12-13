@@ -1,1 +1,1 @@
-{"versionName": "0.4.50", "versionCode": 168, "sha256": "2184c095bb88ff66f7c5b77601cf86b86b5747d13150fc25bb825c65e40290d9", "notes": "Ao retomar um PDF, o GR Cutter mantém os materiais que o operador solicitou originalmente para conferir as partes recém-recebidas."}
+{"versionName": "0.4.51", "versionCode": 169, "sha256": "0b1f14dfc6cb4de4f8ec32802c4f93bd45995c4ca09c4b6d339cdd8d8e8ec9f9", "notes": "O GR Cutter descarta pedidos de início que o serviço Android não confirmou no prazo e mantém as filas pausadas para uma nova ação explícita."}
