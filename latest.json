@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "0.4.55",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.55/GR_Cutter_Android_v0.4.55.apk",
-  "sha256": "a6091b38d823be7c86b44d75582ce2e53391b2acd0d2d72043490254f72f8e81",
-  "notes": "Cortar agora e Cortar novamente preservam a pe\u00e7a na fila se a sess\u00e3o Bluetooth mudar durante a prepara\u00e7\u00e3o. Um novo toque autoriza o in\u00edcio."
+  "versionCode": 174,
+  "versionName": "0.4.56",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.56/GR_Cutter_Android_v0.4.56.apk",
+  "sha256": "d62c73706ca79fe853f8ad78580f5ec3dfc189c36f975b965079a43410d9e7e2",
+  "notes": "Retomar preserva o marketplace e o material da lista inteira, incluindo impress\u00f5es que ainda n\u00e3o foram recebidas."
 }
