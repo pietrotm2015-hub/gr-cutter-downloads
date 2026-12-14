@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "0.4.64",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.64/GR_Cutter_Android_v0.4.64.apk",
-  "sha256": "787fd91a76e1e183915c010850e431c2af272155229f7cda749dd2b764576128",
-  "notes": "Retomar na lista de um marketplace confere apenas as impress\u00f5es identificadas daquela lista. Uma pend\u00eancia em outro marketplace fica guardada at\u00e9 a retomada correspondente.\nRetomar todos continua dispon\u00edvel para conferir as listas juntas e recuperar impress\u00f5es cujo marketplace ainda n\u00e3o foi identificado."
+  "versionCode": 183,
+  "versionName": "0.4.65",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.65/GR_Cutter_Android_v0.4.65.apk",
+  "sha256": "1694bed9001d5e5bfda05168315008decc831a3d9065d63f66cd726c55f27eb4",
+  "notes": "A confer\u00eancia e a atualiza\u00e7\u00e3o de impress\u00f5es aguardam a vers\u00e3o anunciada pelo Repor antes de aceitar os dados de uma parte.\nQuando uma impress\u00e3o chega com dados de p\u00e1gina inv\u00e1lidos, o GR Cutter preserva o PDF associado, as devolu\u00e7\u00f5es e a fila salva.\nA atualiza\u00e7\u00e3o de impress\u00f5es salva as partes v\u00e1lidas enquanto aguarda a vers\u00e3o atual de uma parte atrasada.\nA importa\u00e7\u00e3o confere o pedido e os campos da atualiza\u00e7\u00e3o antes de registrar ou estornar devolu\u00e7\u00f5es. Impress\u00f5es antigas continuam aceitas no formato original.\nO motivo da recusa do Repor aparece na confer\u00eancia ap\u00f3s o recibo confirmar que a devolu\u00e7\u00e3o n\u00e3o foi baixada."
 }
