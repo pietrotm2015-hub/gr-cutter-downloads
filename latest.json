@@ -1,7 +1,7 @@
 {
-  "versionCode": 189,
-  "versionName": "0.4.71",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.71/GR_Cutter_Android_v0.4.71.apk",
-  "sha256": "5409b9a0614e9ccc245a0980f91d344a6b97a5d7483d919bc13250714911b26b",
-  "notes": "Na folha de 13 polegadas, Editar esta pe\u00e7a deixa mover o corte at\u00e9 5 mm da borda esquerda ou direita. A pr\u00e9via e o corte usam o mesmo limite. A posi\u00e7\u00e3o continua salva por molde."
+  "versionCode": 190,
+  "versionName": "0.4.72",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.72/GR_Cutter_Android_v0.4.72.apk",
+  "sha256": "0feaa159dc99c1cdd8968b597e8848b1c93afca0590747fabdef237c642783c1",
+  "notes": "As novas impress\u00f5es aparecem em Abertos assim que a lista chega do Repor, mesmo se um lote antigo ainda precisar de confer\u00eancia. Atualizar lista consulta as impress\u00f5es, e Carregar continua preparando os cortes selecionados com as verifica\u00e7\u00f5es de sempre."
 }
