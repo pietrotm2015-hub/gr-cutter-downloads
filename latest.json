@@ -1,7 +1,7 @@
 {
-  "versionCode": 195,
-  "versionName": "0.4.77",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.77/GR_Cutter_Android_v0.4.77.apk",
-  "sha256": "20a33113969986a84e5a9a8c3e55e6bdeddaa6679ead7b0bd1cdcd286109ee3f",
-  "notes": "Ao adicionar pe\u00e7as e iniciar as filas, o GR Cutter confirma com o Repor se as devolu\u00e7\u00f5es j\u00e1 conferidas continuam v\u00e1lidas. Altera\u00e7\u00f5es exigem nova confer\u00eancia. A prepara\u00e7\u00e3o tamb\u00e9m tenta recuperar respostas perdidas e identifica o modelo em an\u00e1lise. O pr\u00f3ximo desenho do rolo pode ser preparado durante o corte atual, com nova valida\u00e7\u00e3o antes do envio."
+  "versionCode": 196,
+  "versionName": "0.4.78",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.78/GR_Cutter_Android_v0.4.78.apk",
+  "sha256": "6634ba7be36f7cdb9c4e0f226d47dda726b387a67ed2e2a8ab86969d454dc75a",
+  "notes": "O GR Cutter prepara o SKU e o QR Code durante o corte. A confirma\u00e7\u00e3o da pe\u00e7a d\u00e1 prioridade \u00e0 etiqueta nova na impressora validada. Para cortes manuais sem SKU, o aplicativo consulta o cat\u00e1logo pelo molde e material. A tela de produ\u00e7\u00e3o mostra o estado da impress\u00e3o e abre as pend\u00eancias da impressora."
 }
