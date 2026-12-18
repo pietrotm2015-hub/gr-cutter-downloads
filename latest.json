@@ -1,7 +1,7 @@
 {
-  "versionCode": 193,
-  "versionName": "0.4.75",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.75/GR_Cutter_Android_v0.4.75.apk",
-  "sha256": "1be5d823a6cd6ed2e2ab66ee4b1bdbb22af3a8757701c6f66daab0f5d10b8503",
-  "notes": "Ao tocar em Preparar fila, a Produ\u00e7\u00e3o abre os cortes da impress\u00e3o selecionada. O aviso A conferir identifica o marketplace, o hor\u00e1rio, o lote e o material. Quando falta um molde ou uma variante, o aviso mostra as pe\u00e7as identificadas. Uma refer\u00eancia de imagem incompleta indica a pe\u00e7a para revis\u00e3o e mant\u00e9m as outras na impress\u00e3o."
+  "versionCode": 194,
+  "versionName": "0.4.76",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.76/GR_Cutter_Android_v0.4.76.apk",
+  "sha256": "56c750621e97f4d773e7826fc90545942be2a46c9ce465bfcbe899c0c1c301d5",
+  "notes": "O GR Cutter tenta recuperar a conex\u00e3o durante a confer\u00eancia de devolu\u00e7\u00f5es nas filas Transparente e Privacidade. Se a resposta se perder, procura a confirma\u00e7\u00e3o no Repor antes de prosseguir. Se n\u00e3o conseguir confirmar, mant\u00e9m a fila salva e informa como retomar."
 }
