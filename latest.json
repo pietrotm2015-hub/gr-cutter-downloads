@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "0.4.82",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.82/GR_Cutter_Android_v0.4.82.apk",
-  "sha256": "5922ecff6ca4f205c51335dc4570d2867fb91914ebb94f23a543e63c3f34dc72",
-  "notes": "A fila preserva a consulta do SKU se um corte avulso for interrompido. A retomada usa o v\u00ednculo correto e o carregamento evita ler cada parte duas vezes. O menu mant\u00e9m os bot\u00f5es ao trocar de aba e o painel das duas m\u00e1quinas atualiza somente os textos que mudaram."
+  "versionCode": 201,
+  "versionName": "0.4.83",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.83/GR_Cutter_Android_v0.4.83.apk",
+  "sha256": "722ce6532a16f298da7c8130ffbf11f1ef624dc7d03a9bceeef99568ca641fa3",
+  "notes": "A retomada de impress\u00f5es com v\u00e1rias partes evita reler lotes que n\u00e3o acrescentam outro material. Se um lote estiver danificado, as outras pend\u00eancias continuam vis\u00edveis e o original fica preservado para diagn\u00f3stico."
 }
