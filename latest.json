@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "0.4.83",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.83/GR_Cutter_Android_v0.4.83.apk",
-  "sha256": "722ce6532a16f298da7c8130ffbf11f1ef624dc7d03a9bceeef99568ca641fa3",
-  "notes": "A retomada de impress\u00f5es com v\u00e1rias partes evita reler lotes que n\u00e3o acrescentam outro material. Se um lote estiver danificado, as outras pend\u00eancias continuam vis\u00edveis e o original fica preservado para diagn\u00f3stico."
+  "versionCode": 202,
+  "versionName": "0.4.84",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.84/GR_Cutter_Android_v0.4.84.apk",
+  "sha256": "d8cfa3c01725cf7f8a7fd057865445f277f69b5f80758f360766711481e51352",
+  "notes": "A busca do cat\u00e1logo prioriza o modelo exato e descarta resultados antigos. A fila confere o lote inteiro antes de aceitar confirma\u00e7\u00f5es. Melhoramos a retomada das etiquetas, o cancelamento de conex\u00f5es e o carregamento das miniaturas."
 }
