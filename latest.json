@@ -1,7 +1,7 @@
 {
-  "versionCode": 205,
-  "versionName": "0.4.87",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.87/GR_Cutter_Android_v0.4.87.apk",
-  "sha256": "73f2feb35ed057feea55ea745f42e330243d4b3088fc8975c4c4db473e7a0eb8",
-  "notes": "Na impressora, digite parte do modelo ou do SKU e toque na variante para preencher a etiqueta. A busca tamb\u00e9m est\u00e1 dispon\u00edvel na corre\u00e7\u00e3o de pend\u00eancias e na escolha de etiqueta do corte manual. Confira antes de confirmar."
+  "versionCode": 206,
+  "versionName": "0.4.88",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.88/GR_Cutter_Android_v0.4.88.apk",
+  "sha256": "07fbbce3242577f02eaebeb3f18a993b7d3230a6a89448c4c1847a4ef1863acd",
+  "notes": "Prepara\u00e7\u00e3o com indica\u00e7\u00e3o de etapa e pend\u00eancias por pedido, material e p\u00e1gina. Confer\u00eancia de partes da impress\u00e3o, tratamento de moldes indispon\u00edveis, fila de etiquetas, reconex\u00e3o da impressora durante a produ\u00e7\u00e3o, margens da folha na pr\u00e9via, estimativas e diagn\u00f3stico de demora. As confer\u00eancias e os envios incertos continuam protegidos."
 }
