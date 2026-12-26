@@ -1,7 +1,7 @@
 {
-  "versionCode": 206,
-  "versionName": "0.4.88",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.88/GR_Cutter_Android_v0.4.88.apk",
-  "sha256": "07fbbce3242577f02eaebeb3f18a993b7d3230a6a89448c4c1847a4ef1863acd",
-  "notes": "Prepara\u00e7\u00e3o com indica\u00e7\u00e3o de etapa e pend\u00eancias por pedido, material e p\u00e1gina. Confer\u00eancia de partes da impress\u00e3o, tratamento de moldes indispon\u00edveis, fila de etiquetas, reconex\u00e3o da impressora durante a produ\u00e7\u00e3o, margens da folha na pr\u00e9via, estimativas e diagn\u00f3stico de demora. As confer\u00eancias e os envios incertos continuam protegidos."
+  "versionCode": 207,
+  "versionName": "0.4.89",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.89/GR_Cutter_Android_v0.4.89.apk",
+  "sha256": "b51515e7da87199c87fe52bfaa03f8a5c7880dd0a263cd8c360890f667790891",
+  "notes": "Pular vinco na bobina de Privacidade, na fila e no modo foco. Selecione a primeira pe\u00e7a atingida, confira as anteriores e ajuste o rolo antes de retomar. Reaproveite as etiquetas j\u00e1 impressas."
 }
