@@ -1,7 +1,7 @@
 {
-  "versionCode": 207,
-  "versionName": "0.4.89",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.89/GR_Cutter_Android_v0.4.89.apk",
-  "sha256": "b51515e7da87199c87fe52bfaa03f8a5c7880dd0a263cd8c360890f667790891",
-  "notes": "Pular vinco na bobina de Privacidade, na fila e no modo foco. Selecione a primeira pe\u00e7a atingida, confira as anteriores e ajuste o rolo antes de retomar. Reaproveite as etiquetas j\u00e1 impressas."
+  "versionCode": 208,
+  "versionName": "0.4.90",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.90/GR_Cutter_Android_v0.4.90.apk",
+  "sha256": "d60729d38040e6b28699838517f2fb65c0fec7cb2ac03c215516d83873d792cb",
+  "notes": "Retomada ap\u00f3s vinco preserva as pe\u00e7as em andamento quando chega outra impress\u00e3o. Prepara\u00e7\u00e3o de filas grandes, abertura do cat\u00e1logo, confer\u00eancia de devolu\u00e7\u00f5es e busca de etiquetas otimizadas. Diagn\u00f3sticos pelo v\u00ednculo do Repor com confirma\u00e7\u00e3o de recebimento."
 }
