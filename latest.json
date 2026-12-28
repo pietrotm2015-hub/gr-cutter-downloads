@@ -1,7 +1,7 @@
 {
-  "versionCode": 210,
-  "versionName": "0.4.92",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.92/GR_Cutter_Android_v0.4.92.apk",
-  "sha256": "92d2edcfe93791bbb21bc63efbe981ec74975e1760075b5eb1871aa687396e7c",
-  "notes": "Quando a m\u00e1quina responde com c\u00f3digo 5 ap\u00f3s o envio, o app consulta o estado novamente sem reenviar o corte. A impress\u00e3o autom\u00e1tica usa o in\u00edcio f\u00edsico confirmado. A confer\u00eancia manual preserva a ordem das pe\u00e7as e a fila impede que uma etiqueta pronta ultrapasse outra pendente do mesmo lote."
+  "versionCode": 211,
+  "versionName": "0.4.93",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.93/GR_Cutter_Android_v0.4.93.apk",
+  "sha256": "ac90846b6808c00b3ea496d9fc2daa05bb5b688eb59398ff1c74050df5fc043b",
+  "notes": "Em Marketplaces, use Ver cortes para consultar a impress\u00e3o antes de preparar a fila. A pr\u00e9via mostra pedidos, p\u00e1ginas, SKUs e materiais. Se o download de um molde falhar, a prepara\u00e7\u00e3o identifica a pe\u00e7a e preserva as verifica\u00e7\u00f5es para retomar sem repetir os cortes. Se o fornecedor mudar o desenho, confira a pe\u00e7a em Trocar modelo. O desenho diferente n\u00e3o \u00e9 autorizado automaticamente."
 }
