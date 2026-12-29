@@ -1,7 +1,7 @@
 {
-  "versionCode": 211,
-  "versionName": "0.4.93",
-  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.93/GR_Cutter_Android_v0.4.93.apk",
-  "sha256": "ac90846b6808c00b3ea496d9fc2daa05bb5b688eb59398ff1c74050df5fc043b",
-  "notes": "Em Marketplaces, use Ver cortes para consultar a impress\u00e3o antes de preparar a fila. A pr\u00e9via mostra pedidos, p\u00e1ginas, SKUs e materiais. Se o download de um molde falhar, a prepara\u00e7\u00e3o identifica a pe\u00e7a e preserva as verifica\u00e7\u00f5es para retomar sem repetir os cortes. Se o fornecedor mudar o desenho, confira a pe\u00e7a em Trocar modelo. O desenho diferente n\u00e3o \u00e9 autorizado automaticamente."
+  "versionCode": 212,
+  "versionName": "0.4.94",
+  "apkUrl": "https://github.com/pietrotm2015-hub/gr-cutter-downloads/releases/download/android-v0.4.94/GR_Cutter_Android_v0.4.94.apk",
+  "sha256": "198205c809b0cd564d46d4696e46d93c7d1c81e12aa19387cfef9e769afe2fd6",
+  "notes": "Marketplaces separa impress\u00f5es diferentes da mesma loja. Lotes sem uso h\u00e1 mais de 3 dias ficam em Ver inativos, com a fila preservada. Na impress\u00e3o carregada, toque no aviso fixo de pe\u00e7as sem molde para escolher o corte. Em caso de conflito HTTP 409 na leitura, o aplicativo confere a impress\u00e3o novamente uma vez."
 }
